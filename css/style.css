@@ -1,0 +1,243 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Roboto', sans-serif ;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+    transition: .4s;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    transition: .4s;
+}
+
+#header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    background: rgba(255, 255, 255, 0.16);
+    backdrop-filter: blur(10px);
+}
+
+.header a {
+    color: rgba(31, 46, 53, 0.8);
+    font-size: 18px;
+    font-weight: 400;
+    padding: 0 25px;
+
+}
+
+.header a:hover {
+    text-decoration: underline;
+    color: rgb(238, 53, 0.8);
+}
+
+.header-menu select {
+    color: rgba(31, 46, 53, 0.8);
+    font-size: 18px;
+    font-weight: 400;
+
+    border: none;
+    background: none;
+    cursor: pointer;
+    margin: 0 25px;
+}
+
+.header-menu select:hover {
+    text-decoration: underline;
+    color: rgb(238, 66, 72);
+}
+
+.header-icons a {
+    padding: 0 12px;
+}
+
+.header  {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.information-text h1 {
+    color: rgb(31, 46, 53);
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 133.69%;
+}
+
+.information h1 span {
+    color:  rgb(238, 66, 72)
+}
+
+.information-text p {
+    color: rgb(48, 68, 78);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 23px;
+    width: 520px;
+    padding: 24px 0;
+}
+
+.information-text button {
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-weight: 400;
+
+    border-radius: 4px;
+    background: rgb(238, 66, 72);
+    padding: 12px 32px;
+}
+
+.information-text button:hover {
+    background: rgb(31, 46, 53);
+    transition: 1s;
+}
+
+.information {
+    padding:125px 0;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+
+}
+
+.welcome-text h1 {
+    color: rgb(31, 46, 53);
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 133.69%;
+    width: 454px;
+}
+
+.welcome-text h1 span {
+    color: rgb(238, 66, 72);
+}
+
+.welcome-text p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 150%;
+    color:rgb(31, 46, 53);
+    width: 530px;
+    padding-top: 24px;
+}
+
+.welcome-text p span {
+    color: rgb(238, 66, 72)
+}
+
+.welcome {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#welcome {
+    background: rgb(247, 247, 247);
+}
+
+.service h1 {
+    color: rgb(31, 46, 53);
+    font-size: 32px;
+    font-weight: 500;
+    text-align: center;
+}
+.service-block h2 {
+    color: rgb(238, 66, 72);
+    font-size: 28px;
+    font-weight: 500;
+    padding-top: 15px;
+}
+
+.service-block p {
+    color: rgb(48, 68, 78);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 150%;
+    width: 329px;
+    padding: 15px 0;
+
+}
+
+.service-block button:hover {
+    background: rgb(31, 46, 53);
+    transition: 1s;
+}
+
+.service-block button {
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    font-weight: 400;
+
+    border-radius: 4px;
+    background: rgb(238, 66, 72);
+    padding: 8px 16px;
+
+}
+
+.service-blocks{
+    display: flex;
+    justify-content:space-around ;
+    align-items: center;
+    padding: 41px 0;
+}
+
+.service {
+    padding: 116px 0;
+
+}
+
+.contact-left h1 {
+    color: rgb(38, 50, 56);
+    font-size: 18px;
+    font-weight: 700;
+    padding: 10px 105px 8px 0;
+}
+.contact-left p {
+    color: rgb(38, 50, 56);
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 149.19%;
+}
+
+.contact-right h1 {
+    color: rgb(38, 50, 56);
+    font-size: 24px;
+    font-weight: 700;
+    padding-bottom: 15px;
+
+}
+
+.contact-right p {
+    color: rgb(38, 50, 56);
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 149.19%;
+}
+
+.contact {
+    display: flex;
+    align-items: end;
+}
+
+.footer {
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+    padding: 10px 0;
+}
+#footer {
+    margin-top: 24px;
+    background: rgb(238, 66, 72);
+}
